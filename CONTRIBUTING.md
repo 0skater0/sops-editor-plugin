@@ -112,6 +112,15 @@ SOPS_ACCEPT=1 SOPS_ACCEPT_TARGET=wsl SOPS_WSL_E2E_MODE=wslexe ./gradlew test --r
 
 The acceptance test extends the platform's JUnit 3 style `FileEditorManagerTestCase`, so the build puts the JUnit 4 jar that ships with the IDE distribution on the test classpath.
 
+## AI-assisted contributions
+
+You can use AI for code, issues and pull requests. Say so, and check the result before you send it.
+
+- Mention it in the issue or the pull request description. It doesn't count against you, it tells me where to look more closely.
+- Read what the AI wrote, run `./gradlew test` and try the change in the sandbox IDE (`./gradlew runIde`). You should be able to explain every change if I ask. For anything that touches logging, check the rules in [Coding conventions](#coding-conventions) yourself.
+
+Issues and pull requests that look unreviewed will be closed.
+
 ## Release process
 
 1. Bump `pluginVersion` in `gradle.properties`.

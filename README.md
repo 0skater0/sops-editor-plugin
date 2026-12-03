@@ -165,7 +165,7 @@ You need JDK 21 to build.
 
 ## Contributing
 
-Issues and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) covers the dev setup and the conventions.
+Issues and pull requests are welcome, also with AI help if you say so and check the result. [CONTRIBUTING.md](CONTRIBUTING.md) covers the dev setup and the conventions.
 
 ## License
 
