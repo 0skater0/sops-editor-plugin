@@ -4,7 +4,7 @@ Thanks for considering a contribution. This document covers how to set the proje
 
 ## Code of Conduct
 
-Everyone taking part in this project is expected to follow the [Code of Conduct](https://github.com/0skater0/.github/blob/main/CODE_OF_CONDUCT.md).
+Everyone taking part in this project is expected to follow the [Code of Conduct](https://github.com/0skater0/.github/blob/master/CODE_OF_CONDUCT.md).
 
 ## Ways to contribute
 
