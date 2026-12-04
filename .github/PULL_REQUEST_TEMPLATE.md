@@ -8,10 +8,11 @@
 
 - [ ] Code builds locally (`./gradlew buildPlugin`)
 - [ ] Unit tests pass (`./gradlew test`)
-- [ ] New user-facing strings go through `SopsBundle.message(...)` with matching entries in both `SopsBundle.properties` and `SopsBundle_de.properties`
+- [ ] New user-facing strings go through `SopsBundle.message(...)` with a matching entry in `SopsBundle.properties`
 - [ ] `CHANGELOG.md` updated under `## [Unreleased]`
 - [ ] No secrets, decrypted content or full command lines added to log calls
-- [ ] Plugin verifier is clean (`./gradlew verifyPlugin`)
+- [ ] Plugin verifier is clean (`./gradlew verifyPlugin`), only needed if you touched `plugin.xml` or platform APIs (CI does not run it)
+- [ ] If AI did a meaningful part of the work, I said so above and reviewed the result.
 
 ## Breaking changes
 
